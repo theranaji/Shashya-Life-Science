@@ -86,15 +86,16 @@ button {
     letter-spacing: 0.08em;
 }
 
-.logo-symbol {
-    width: 42px;
-    height: 42px;
-    border: 1px solid var(--dark-green);
-    border-radius: 50%;
-    display: grid;
-    place-items: center;
-    font-family: "Playfair Display", serif;
-    font-size: 25px;
+.logo-image {
+    display: block;
+    width: 170px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.footer-logo .logo-image {
+    width: 170px;
 }
 
 .logo-text {
